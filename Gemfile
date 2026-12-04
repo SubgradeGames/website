@@ -10,7 +10,7 @@ gem "jekyll-admin", "~> 0.11"
 gem "bundler"
 gem "jekyll", "~> 3.10.0"
 gem "listen", "~> 3.7"
-gem "rack", "~> 2.2.3"
+gem "rack", "~> 2.2.26"
 gem "webrick", "~> 1.7"
 
 group :jekyll_plugins do
